@@ -1,0 +1,1 @@
+PHP is a server-side scripting language designed specifically for the web.
